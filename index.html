@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sibtain Khan — Portfolio (Redesign)</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- ScrollReveal -->
+  <script src="https://unpkg.com/scrollreveal"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <nav role="navigation" aria-label="Main navigation">
+    <div class="brand">SibtainKhan</div>
+    <ul role="menubar" aria-label="Primary">
+      <li role="none"><a role="menuitem" class="active" href="#home">Home</a></li>
+      <li role="none"><a role="menuitem" href="#about">About</a></li>
+      <li role="none"><a role="menuitem" href="#skills">Skills</a></li>
+      <li role="none"><a role="menuitem" href="#projects">Projects</a></li>
+      <li role="none"><a role="menuitem" href="#services">Services</a></li>
+      <li role="none"><a role="menuitem" href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header id="home" aria-label="Homepage hero">
+    <div class="hero-wrap">
+      <div class="hero-left">
+        <h1>Hi — I'm<br>Sibtain Abbas Shigri</h1>
+        <div class="typing" aria-live="polite" aria-atomic="true"></div>
+        <p class="hero-desc">Passionate developer & designer — building secure, elegant digital experiences. I blend
+          modern UI with pragmatic code, and a pinch of creative rebellion.</p>
+        <div class="cta-group">
+          <a class="btn" href="https://drive.google.com/file/d/1K0DE6NLMRbvdm62mTge4ZgS1Qy0dIXMG/view?usp=drive_link"
+            target="_blank" rel="noopener">Resume</a>
+          <a class="btn ghost" href="https://github.com/SibtainKhan" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+
+      <div class="hero-right" aria-hidden="true">
+        <div class="portrait" id="portrait">
+          <!-- Replace 'img.jpg' with your real image or keep placeholder -->
+          <img src="img.jpg" alt="Portrait photo of Sibtain Khan" />
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="sr-hidden">
+      <h2>About Me</h2>
+      <p>Hello! I am <strong>Sibtain Abbas Shigri</strong>, a versatile developer and designer who loves to craft
+        beautiful, secure, and functional experiences. I work across web design, graphic design, ethical hacking, and
+        software development — delivering thoughtful outcomes with pragmatic code.</p>
+    </section>
+
+    <section id="skills" class="sr-hidden">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Web Designer</h3>
+          <div class="skill-meter" aria-hidden="true"><i style="width:100%"></i></div>
+        </div>
+        <div class="skill-card">
+          <h3>Graphic Designer</h3>
+          <div class="skill-meter" aria-hidden="true"><i style="width:100%"></i></div>
+        </div>
+        <div class="skill-card">
+          <h3>Ethical Hacking</h3>
+          <div class="skill-meter" aria-hidden="true"><i style="width:100%"></i></div>
+        </div>
+        <div class="skill-card">
+          <h3>MS Office Specialist</h3>
+          <div class="skill-meter" aria-hidden="true"><i style="width:100%"></i></div>
+        </div>
+        <div class="skill-card">
+          <h3>Web Developer</h3>
+          <div class="skill-meter" aria-hidden="true"><i style="width:100%"></i></div>
+        </div>
+        <div class="skill-card">
+          <h3>C++ Developer</h3>
+          <div class="skill-meter" aria-hidden="true"><i style="width:100%"></i></div>
+        </div>
+        <div class="skill-card">
+          <h3>Python Developer</h3>
+          <div class="skill-meter" aria-hidden="true"><i style="width:100%"></i></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="sr-hidden">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <div class="project-wrap">
+          <article class="project-card" data-title="AirBnb Clone">
+            <h3>AirBnb Website Clone</h3>
+            <p>A responsive Airbnb-like clone built with React and Firebase providing dynamic listings and search.</p>
+            <div class="muted">React · Firebase · CSS3</div>
+          </article>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-wrap">
+          <article class="project-card" data-title="Weather App">
+            <h3>Weather Forecasting Website</h3>
+            <p>Real-time weather updates powered by OpenWeather API with an elegant UI and offline-friendly caching.</p>
+            <div class="muted">JavaScript · OpenWeather API · PWA</div>
+          </article>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-wrap">
+          <article class="project-card" data-title="Chat App">
+            <h3>Chatting App Design</h3>
+            <p>Modern chat application with Firebase Auth, Firestore realtime messaging and a slick UI/UX.</p>
+            <div class="muted">Firebase · Firestore · UI/UX</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="sr-hidden">
+      <h2>Services</h2>
+      <div class="services">
+        <div class="service">
+          <h4>Web Design</h4>
+          <p>Responsive, accessible websites that convert and delight users.</p>
+        </div>
+        <div class="service">
+          <h4>Graphic Design</h4>
+          <p>Logos, banners, and visuals with strong brand clarity.</p>
+        </div>
+        <div class="service">
+          <h4>Ethical Hacking</h4>
+          <p>Security audits and penetration testing to harden your stack.</p>
+        </div>
+        <div class="service">
+          <h4>Software Development</h4>
+          <p>Scalable, maintainable systems built with clean architecture.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="sr-hidden">
+      <h2>Contact Me</h2>
+      <div id="contact-card" role="form" aria-labelledby="contact">
+        <form id="contact-form">
+          <div class="grid-col-2">
+            <input id="name" name="user_name" type="text" placeholder="Your name" required>
+            <input id="email" name="user_email" type="email" placeholder="Your email" required>
+          </div>
+          <textarea id="message" name="message" rows="6" placeholder="Your message" required></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    © <span id="year"></span> Sibtain Abbas Shigri — Built with pride & caffeine.
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>
